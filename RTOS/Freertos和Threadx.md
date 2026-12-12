@@ -2,7 +2,8 @@
 title: FreeRTOS和ThreadX
 type: note
 status: seed
-tags: ["RTOS"]
+tags:
+  - RTOS
 aliases: []
 sources: []
 updated_at: 2026-04-27

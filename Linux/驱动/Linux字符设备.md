@@ -2,9 +2,18 @@
 title: Linux 字符设备驱动
 type: note
 status: active
-tags: ["Linux", "驱动", "字符设备", "cdev", "file_operations"]
-aliases: ["字符设备驱动", "char device driver", "cdev"]
-sources: ["https://www.cnblogs.com/fortunely/p/16396800.html"]
+tags:
+  - Linux
+  - 驱动
+  - 字符设备
+  - cdev
+  - file_operations
+aliases:
+  - 字符设备驱动
+  - char device driver
+  - cdev
+sources:
+  - https://www.cnblogs.com/fortunely/p/16396800.html
 updated_at: 2026-05-01
 ---
 # Linux 字符设备驱动

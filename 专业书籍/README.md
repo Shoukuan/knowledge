@@ -2,8 +2,11 @@
 title: 专业书籍
 type: index
 status: seed
-tags: ["books", "reference"]
-aliases: ["专业参考书"]
+tags:
+  - books
+  - reference
+aliases:
+  - 专业参考书
 sources: []
 updated_at: 2026-04-29
 ---

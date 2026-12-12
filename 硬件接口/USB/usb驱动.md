@@ -2,12 +2,17 @@
 title: 基于cherryUSB的USB驱动实现详解
 type: note
 status: seed
-tags: ["硬件接口", "USB"]
+tags:
+  - 硬件接口
+  - USB
 aliases: []
 sources: []
 updated_at: 2026-04-27
 ---
 # 基于cherryUSB的USB驱动实现详解
+
+> **本文覆盖**：cherryUSB 的三层结构（HAL / 协议栈 / 类驱动）、初始化与枚举的实现流程、DWC3 控制器收发包的寄存器操作。赶时间看「2. 驱动结构」，只关心寄存器就跳到「DWC3」。
+
 ## 1. 概述
 
 cherryUSB 是一款开源、跨平台的 USB 协议栈，支持主机（Host）和设备（Device）模式，适用于多种 MCU/SoC 平台。其驱动实现以模块化、可移植为设计目标，便于适配不同硬件控制器。cherryUSB 驱动主要负责 USB 控制器的初始化、设备枚举、数据传输和中断处理等核心功能。

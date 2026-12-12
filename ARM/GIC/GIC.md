@@ -2,9 +2,16 @@
 title: GIC
 type: note
 status: active
-tags: ["ARM", "GIC", "中断"]
-aliases: ["Generic Interrupt Controller", "ARM GIC"]
-sources: ["ARM/GIC/GIC600/gic_600.md", "ARM/架构/异常和中断处理.md"]
+tags:
+  - ARM
+  - GIC
+  - 中断
+aliases:
+  - Generic Interrupt Controller
+  - ARM GIC
+sources:
+  - ARM/GIC/GIC600/gic_600.md
+  - ARM/架构/异常和中断处理.md
 updated_at: 2026-04-28
 ---
 # GIC

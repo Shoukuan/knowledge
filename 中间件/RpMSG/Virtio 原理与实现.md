@@ -2,7 +2,9 @@
 title: Virtio 原理与实现
 type: note
 status: seed
-tags: ["中间件", "RpMSG"]
+tags:
+  - 中间件
+  - RpMSG
 aliases: []
 sources: []
 updated_at: 2026-04-27

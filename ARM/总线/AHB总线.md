@@ -2,9 +2,17 @@
 title: AHB 总线
 type: note
 status: active
-tags: ["ARM", "AHB", "AMBA", "总线"]
-aliases: ["AHB总线", "AMBA AHB", "Advanced High-performance Bus"]
-sources: ["https://blog.csdn.net/zhoutaopower/article/details/103718009"]
+tags:
+  - ARM
+  - AHB
+  - AMBA
+  - 总线
+aliases:
+  - AHB总线
+  - AMBA AHB
+  - Advanced High-performance Bus
+sources:
+  - https://blog.csdn.net/zhoutaopower/article/details/103718009
 updated_at: 2026-05-01
 ---
 # AHB 总线

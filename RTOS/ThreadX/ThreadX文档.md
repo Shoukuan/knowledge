@@ -2,7 +2,9 @@
 title: ThreadX 文档
 type: note
 status: seed
-tags: ["RTOS", "ThreadX"]
+tags:
+  - RTOS
+  - ThreadX
 aliases: []
 sources: []
 updated_at: 2026-04-27

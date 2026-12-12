@@ -2,12 +2,18 @@
 title: Linux 启动时间优化实战，2.41 秒启动应用
 type: note
 status: seed
-tags: ["Linux", "uboot+Linux Kernel启动", "Linux kernel启动"]
+tags:
+  - Linux
+  - uboot+Linux Kernel启动
+  - Linux kernel启动
 aliases: []
 sources: []
 updated_at: 2026-04-27
 ---
 # Linux 启动时间优化实战，2.41 秒启动应用
+
+> **本文覆盖**：从 Uboot 到 init 的七个阶段与关键函数。注意是 x86 视角（BIOS/UEFI、`arch/x86/boot`），对照嵌入式时要换成 uboot 与 arm 的对应实现。赶时间看「3. 内核解压和初始化」，那节把 `start_kernel` 到 `early_initcall` 的调用顺序列全了。
+
 [Linux 启动时间优化实战，2.41 秒启动应用！](https://cloud.tencent.com/developer/article/1991012)
 
 Linux 内核启动过程是一个复杂且多步骤的过程，从系统上电开始，到最终启动用户空间的 init 进程。这个过程涉及多层次的初始化和配置，以下是详细的启动过程，包括关键的函数调用：

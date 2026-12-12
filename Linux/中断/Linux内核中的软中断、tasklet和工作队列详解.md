@@ -2,7 +2,9 @@
 title: Linux内核中的软中断、tasklet和工作队列详解
 type: note
 status: seed
-tags: ["Linux", "中断"]
+tags:
+  - Linux
+  - 中断
 aliases: []
 sources: []
 updated_at: 2026-04-27

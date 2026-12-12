@@ -2,7 +2,9 @@
 title: 【原创】linux设备模型之kset/kobj/ktype分析
 type: note
 status: seed
-tags: ["Linux", "驱动"]
+tags:
+  - Linux
+  - 驱动
 aliases: []
 sources: []
 updated_at: 2026-04-27

@@ -2,9 +2,18 @@
 title: Linux 内核启动流程
 type: note
 status: active
-tags: ["Linux", "内核", "启动", "boot", "start_kernel"]
-aliases: ["Linux boot流程", "内核启动过程", "kernel boot sequence"]
-sources: ["https://www.cnblogs.com/lcw/p/3337937.html"]
+tags:
+  - Linux
+  - 内核
+  - 启动
+  - boot
+  - start_kernel
+aliases:
+  - Linux boot流程
+  - 内核启动过程
+  - kernel boot sequence
+sources:
+  - https://www.cnblogs.com/lcw/p/3337937.html
 updated_at: 2026-05-01
 ---
 # Linux 内核启动流程

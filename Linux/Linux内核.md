@@ -2,9 +2,15 @@
 title: Linux 内核
 type: note
 status: active
-tags: ["Linux", "内核"]
-aliases: ["Linux kernel", "Linux Kernel", "Kernel"]
-sources: ["https://linux-kernel-labs-zh.xyz/lectures/intro.html"]
+tags:
+  - Linux
+  - 内核
+aliases:
+  - Linux kernel
+  - Linux Kernel
+  - Kernel
+sources:
+  - https://linux-kernel-labs-zh.xyz/lectures/intro.html
 updated_at: 2026-04-28
 ---
 # Linux 内核

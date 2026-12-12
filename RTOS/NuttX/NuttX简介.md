@@ -2,9 +2,16 @@
 title: NuttX 简介
 type: note
 status: active
-tags: ["NuttX", "RTOS", "POSIX", "嵌入式"]
-aliases: ["NuttX RTOS", "NuttX实时操作系统"]
-sources: ["https://juejin.cn/post/7321993405414932531"]
+tags:
+  - NuttX
+  - RTOS
+  - POSIX
+  - 嵌入式
+aliases:
+  - NuttX RTOS
+  - NuttX实时操作系统
+sources:
+  - https://juejin.cn/post/7321993405414932531
 updated_at: 2026-05-01
 ---
 # NuttX 简介

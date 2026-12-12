@@ -2,7 +2,9 @@
 title: PLIC CLINT
 type: note
 status: seed
-tags: ["RiscV", "中断"]
+tags:
+  - RiscV
+  - 中断
 aliases: []
 sources: []
 updated_at: 2026-04-27

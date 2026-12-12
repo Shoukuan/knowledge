@@ -2,9 +2,18 @@
 title: Linux proc 文件系统
 type: note
 status: active
-tags: ["Linux", "调试", "proc", "procfs", "性能分析"]
-aliases: ["proc文件系统", "procfs", "/proc"]
-sources: ["https://www.cnblogs.com/yungyu16/p/13193442.html"]
+tags:
+  - Linux
+  - 调试
+  - proc
+  - procfs
+  - 性能分析
+aliases:
+  - proc文件系统
+  - procfs
+  - /proc
+sources:
+  - https://www.cnblogs.com/yungyu16/p/13193442.html
 updated_at: 2026-05-01
 ---
 # Linux proc 文件系统

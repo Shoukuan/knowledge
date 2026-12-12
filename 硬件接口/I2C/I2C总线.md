@@ -2,9 +2,18 @@
 title: I2C 总线
 type: note
 status: active
-tags: ["I2C", "总线", "协议", "硬件接口"]
-aliases: ["I2C协议", "I2C bus", "I2C总线协议"]
-sources: ["https://blog.csdn.net/guoguo295/article/details/41479353", "raw/sources/web/I2C总线.md"]
+tags:
+  - I2C
+  - 总线
+  - 协议
+  - 硬件接口
+aliases:
+  - I2C协议
+  - I2C bus
+  - I2C总线协议
+sources:
+  - https://blog.csdn.net/guoguo295/article/details/41479353
+  - raw/sources/web/I2C总线.md
 updated_at: 2026-05-01
 ---
 # I2C 总线

@@ -1,120 +1,18 @@
 # CLAUDE.md
 
-This file provides guidance to Claude Code (claude.ai/code) when working with this repository.
+本仓库是个人技术笔记库，只存 Markdown 正文，不维护站点、脚本与自动索引。
 
-## Project Overview
+## 规则
 
-This is a **personal knowledge base** for embedded systems, chip infrastructure, and engineering practice. Content covers Linux, RTOS, ARM, RISC-V, hardware interfaces, middleware, verification tools, and debugging workflows.
-
-The repo is being upgraded from flat "notes in directories" into a **searchable, linkable, sustainably-maintained wiki** with YAML frontmatter, backlinks, entity/concept pages, and static search.
-
-## Key Directories
-
-| Directory | Purpose |
-|-----------|---------|
-| `wiki/` | Curated wiki pages |
-| `wiki/entities/` | Entity pages: Linux, ARM, RISC-V, FreeRTOS, ThreadX, OpenAMP, AUTOSAR, etc. |
-| `wiki/concepts/` | Concept pages: interrupts, GIC, memory management, USB, PCIe, IPC, DTS, scheduling, etc. |
-| `wiki/queries/` | Q&A, comparisons, summaries |
-| `scripts/` | Python automation scripts |
-| `docs/` | Generated docs: search index, repo index, GitHub Pages deployment |
-| `阅读清单.md` | Consolidated external reading list (replaces 44 scattered stub files) |
-| `工程实践/` | Engineering practice notes: Git, VIM, Markdown, tools |
-| `专业书籍/` | Reference books (PDFs stored locally, not in git) |
-| `仿真工具/` | SI/PI simulation tools: SIwave, HFSS (PDFs/ZIPs local only) |
-| `智能手表/` | Smartwatch reference projects (ZIPs local only) |
-| Root category dirs | Linux/, ARM/, RTOS/, RiscV/, 存储/, 算法/, 硬件接口/, 中间件/, 验证工具/, Trace32/ — flat markdown notes |
-
-## Frontmatter Schema
-
-Every wiki page uses YAML frontmatter. Scripts read frontmatter first, not just filenames:
-
-```yaml
----
-title: "Page Title"          # Aligned with H1 heading
-type: hub|note|guide|reference|index|overview|log|source|entity|concept|query|schema|purpose|backlink
-status: active|seed|draft|archived
-tags: ["tag1", "tag2"]       # Derived from directory path + topic keywords
-aliases: ["alternative name"]# For search recall and wikilink compatibility
-sources: ["original source URL or file path"]
-updated_at: 2026-04-28        # ISO date, last structured update
----
-```
-
-**Rules:**
-- Scripts fill missing metadata without overwriting manual edits.
-- Generated files and manually-maintained files are kept in separate layers.
-- Index and search scripts always read frontmatter first.
-
-## Automation Scripts
-
-All scripts are in `scripts/` (Python):
-
-| Script | Purpose |
-|--------|---------|
-| `format_and_index.py` | Normalize markdown frontmatter and generate `docs/REPO_INDEX.md` |
-| `normalize_frontmatter.py` | Audit and fix YAML frontmatter across all markdown files |
-| `generate_beautified_index.py` | Generate categorized, collapsible repo index with search |
-| `bootstrap_seed_knowledge.py` | Seed wiki pages from existing flat markdown notes |
-| `build_backlinks.py` | Build reverse links between wiki pages |
-| `build_source_summaries.py` | Generate source trace summaries (outputs to docs/) |
-| `promote_source_stubs.py` | Promote seed notes to full wiki pages |
-| `audit_external_links.py` | Audit external links for broken/dead URLs |
-| `find_large_files.py` | Find large files in the repository |
-
-Additional Python scripts:
-| Script | Purpose |
-|--------|---------|
-| `frontmatter_utils.py` | Shared utilities for frontmatter parsing and manipulation |
-
-### GitHub CI/CD
-| File | Purpose |
-|------|---------|
-| `.github/workflows/deploy-docs.yml` | Auto-deploy `docs/` to `gh-pages` branch on push to `master` (or manual trigger) |
-
-## Content Domains
-
-Main technical domains covered:
-- **Linux**: kernel internals, boot flow, process scheduling, memory management, interrupts, drivers, DTS, debugging
-- **ARM**: Core architecture (lock-step/split-step), GIC/GIC600, CoreSight
-- **RISC-V**: base ISA, interrupts (PLIC/CLINT), boot sequences, riscv-dv
-- **RTOS**: FreeRTOS, ThreadX, NuttX
-- **Hardware Interfaces**: USB (enumeration, descriptors, DFU, fastboot), SPI, PCIe, I2C, CAN
-- **Middleware**: OpenAMP, AutoSAR, DDS, RPC, QNX IPC, RpMSG/Virtio, DMA-BUF
-- **Verification Tools**: ZEBU+VDK, Palladium+Helium, TCL, Trace32
-- **Storage**: DDR/SDRAM, DDR firmware
-- **Simulation**: SI/PI simulation (SIwave, HFSS), package/PCB extraction
-- **Engineering Practice**: Git, VIM, Markdown, performance optimization
-
-## Development Workflow
-
-### GitHub Pages
-- Deployed via `.github/workflows/deploy-docs.yml` — pushes `docs/` to `gh-pages` branch
-- Static search lives at `docs/search.html`
-
-### Adding New Content
-1. Write the markdown note in the appropriate category directory
-2. Add YAML frontmatter following the schema above
-3. Run the format-and-index script:
-   ```bash
-   python3 scripts/format_and_index.py
-   ```
-
-### Wiki Page Generation
-1. Run seed knowledge bootstrap:
-   ```bash
-   python3 scripts/bootstrap_seed_knowledge.py
-   ```
-2. Build backlinks:
-   ```bash
-   python3 scripts/build_backlinks.py
-   ```
-
-## Important Conventions
-
-- **Naming**: Chinese filenames are used throughout; do not rename them without explicit instruction.
-- **Frontmatter**: Always preserve existing frontmatter; only fill in missing fields.
-- **Links**: Use standard Markdown links. `[[wikilinks]]` are being gradually introduced.
-- **H1**: Each page has exactly one H1 heading, aligned with `title` in frontmatter.
-- **Raw materials**: Content in `raw/` should be treated as read-only originals.
-- **Binary files**: PDFs and ZIPs are excluded from git tracking via `.gitignore`. Store them externally (NAS, cloud drive) or locally outside the repo. Images (PNG/JPG) used in documentation are tracked.
+- 目录即领域（`Linux/`、`ARM/`、`RTOS/`、`硬件接口/`、`中间件/`、`工程实践/` 等），不要新建顶层分类
+- 一篇笔记一个主题，文件名用中文主题名，已存在的不要重命名
+- frontmatter 固定七字段，块格式 YAML：`title` `type` `status` `tags` `aliases` `sources` `updated_at`，缺的补 `[]`
+- 正文一个 H1，与 `title` 一致
+- 笔记之间用 wikilink：`[[笔记名]]`；重名时写全路径并给显示名，如 `[[验证工具/ZEBU+VDK/使用记录|ZEBU+VDK 使用记录]]`
+- 指向外部资料的链接用普通 Markdown；路径含空格写 `%20`，圆括号写 `%28` `%29`
+- 入口页只有两类，且不再增加：根目录 `知识库.md`，以及每个领域目录下的同名入口页（`Linux/Linux.md`）。不生成自动索引页、反链区、资料摘要页
+- 新增笔记后，把它挂到对应领域入口页的合适分组下 —— 没挂上去的笔记就是孤岛，`笔记索引.base` 的「孤岛」视图会一直显示它
+- 单篇超过 8KB 就在开头加一行「本文覆盖：…，赶时间看第 N 节」，不要硬拆
+- `tags` 只放横向维度（`踩坑`、`待验证`、`性能`、`面试高频`），不要重复目录名
+- PDF、ZIP、仿真工程产物（`.siwaveresults`、`.dat`、`.lvl` 等）不入 git
+- 提交信息用 `feat:` / `chore:` / `fix:` 前缀，一次提交一个意图

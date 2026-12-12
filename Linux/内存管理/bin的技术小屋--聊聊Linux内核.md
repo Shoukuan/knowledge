@@ -2,7 +2,9 @@
 title: bin的技术小屋关于内存管理的分享
 type: note
 status: seed
-tags: ["Linux", "内存管理"]
+tags:
+  - Linux
+  - 内存管理
 aliases: []
 sources: []
 updated_at: 2026-04-27

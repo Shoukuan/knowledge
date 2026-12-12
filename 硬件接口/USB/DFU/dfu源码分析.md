@@ -2,12 +2,18 @@
 title: DFU源码分析
 type: note
 status: seed
-tags: ["硬件接口", "USB", "DFU"]
+tags:
+  - 硬件接口
+  - USB
+  - DFU
 aliases: []
 sources: []
 updated_at: 2026-04-27
 ---
 # DFU源码分析
+
+> **本文覆盖**：DFU 交互时序、Host 端 Download / Upload 流程、Device 端描述符（设备 / 配置 / 字符串）。正文以代码和描述符表为主，整体流程先看开头那张时序图。
+
 ![Dfu交互过程](Dfu交互过程.png)
 
 ## Host端

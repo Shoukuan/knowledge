@@ -2,7 +2,10 @@
 title: DFU使用
 type: note
 status: seed
-tags: ["硬件接口", "USB", "DFU"]
+tags:
+  - 硬件接口
+  - USB
+  - DFU
 aliases: []
 sources: []
 updated_at: 2026-04-27

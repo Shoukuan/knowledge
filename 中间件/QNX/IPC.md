@@ -2,9 +2,18 @@
 title: QNX 进程间通信
 type: note
 status: active
-tags: ["QNX", "IPC", "消息传递", "共享内存", "信号", "微内核"]
-aliases: ["QNX IPC", "QNX进程间通信"]
-sources: ["https://www.qnx.com/developers/docs/6.5.0SP1.update/com.qnx.doc.neutrino_sys_arch/ipc.html"]
+tags:
+  - QNX
+  - IPC
+  - 消息传递
+  - 共享内存
+  - 信号
+  - 微内核
+aliases:
+  - QNX IPC
+  - QNX进程间通信
+sources:
+  - https://www.qnx.com/developers/docs/6.5.0SP1.update/com.qnx.doc.neutrino_sys_arch/ipc.html
 updated_at: 2026-05-01
 ---
 # QNX 进程间通信

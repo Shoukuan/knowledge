@@ -2,9 +2,16 @@
 title: NUMA 架构
 type: note
 status: active
-tags: ["Linux", "内存管理", "NUMA", "numactl"]
-aliases: ["NUMA", "Non-Uniform Memory Access"]
-sources: ["https://rianico.tech/numa-architecture.html"]
+tags:
+  - Linux
+  - 内存管理
+  - NUMA
+  - numactl
+aliases:
+  - NUMA
+  - Non-Uniform Memory Access
+sources:
+  - https://rianico.tech/numa-architecture.html
 updated_at: 2026-05-01
 ---
 # NUMA 架构

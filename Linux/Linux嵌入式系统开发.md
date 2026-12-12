@@ -2,7 +2,8 @@
 title: Linux嵌入式系统开发
 type: note
 status: seed
-tags: ["Linux"]
+tags:
+  - Linux
 aliases: []
 sources: []
 updated_at: 2026-04-27

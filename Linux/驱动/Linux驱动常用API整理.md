@@ -2,9 +2,18 @@
 title: Linux 驱动常用 API 整理
 type: reference
 status: active
-tags: ["Linux", "驱动", "API", "字符设备", "中断", "设备树"]
-aliases: ["Linux驱动API", "driver API reference"]
-sources: ["https://nu-ll.github.io/2020/04/06/Linux驱动常用API整理/"]
+tags:
+  - Linux
+  - 驱动
+  - API
+  - 字符设备
+  - 中断
+  - 设备树
+aliases:
+  - Linux驱动API
+  - driver API reference
+sources:
+  - https://nu-ll.github.io/2020/04/06/Linux驱动常用API整理/
 updated_at: 2026-05-01
 ---
 # Linux 驱动常用 API 整理

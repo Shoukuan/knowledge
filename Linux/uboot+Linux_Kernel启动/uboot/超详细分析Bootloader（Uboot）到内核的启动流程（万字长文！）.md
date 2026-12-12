@@ -2,7 +2,10 @@
 title: 超详细分析Bootloader（Uboot）到内核的启动流程（万字长文！）
 type: note
 status: seed
-tags: ["Linux", "uboot+Linux Kernel启动", "uboot"]
+tags:
+  - Linux
+  - uboot+Linux Kernel启动
+  - uboot
 aliases: []
 sources: []
 updated_at: 2026-04-27

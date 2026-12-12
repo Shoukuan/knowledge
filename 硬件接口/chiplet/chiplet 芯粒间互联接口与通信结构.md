@@ -2,9 +2,15 @@
 title: chiplet 芯粒间互联接口与通信结构
 type: source
 status: active
-tags: ["硬件接口", "chiplet"]
+tags:
+  - 硬件接口
+  - chiplet
 aliases: []
-sources: ["https://blog.csdn.net/cy413026/article/details/131824203", "https://baijiahao.baidu.com/s?id=1714738118817586711", "https://zhuanlan.zhihu.com/p/528003503", "https://zhuanlan.zhihu.com/p/672749098"]
+sources:
+  - https://blog.csdn.net/cy413026/article/details/131824203
+  - https://baijiahao.baidu.com/s?id=1714738118817586711
+  - https://zhuanlan.zhihu.com/p/528003503
+  - https://zhuanlan.zhihu.com/p/672749098
 updated_at: 2026-04-28
 ---
 # chiplet 芯粒间互联接口与通信结构

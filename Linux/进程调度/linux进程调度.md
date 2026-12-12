@@ -2,9 +2,16 @@
 title: linux进程调度
 type: note
 status: active
-tags: ["Linux", "进程调度", "调度器"]
-aliases: ["Linux 调度", "Linux scheduler", "进程调度"]
-sources: ["https://dreamgoing.github.io/linux%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6.html"]
+tags:
+  - Linux
+  - 进程调度
+  - 调度器
+aliases:
+  - Linux 调度
+  - Linux scheduler
+  - 进程调度
+sources:
+  - https://dreamgoing.github.io/linux%E8%BF%9B%E7%A8%8B%E8%B0%83%E5%BA%A6.html
 updated_at: 2026-04-28
 ---
 # linux进程调度

@@ -2,7 +2,9 @@
 title: 锁步核（lock-step）-软件冗余-可分核（split-step）
 type: note
 status: seed
-tags: ["ARM", "Core"]
+tags:
+  - ARM
+  - Core
 aliases: []
 sources: []
 updated_at: 2026-04-27

@@ -2,7 +2,9 @@
 title: Linux PCIe源码解析
 type: note
 status: seed
-tags: ["硬件接口", "PCIe"]
+tags:
+  - 硬件接口
+  - PCIe
 aliases: []
 sources: []
 updated_at: 2026-04-27

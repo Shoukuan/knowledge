@@ -2,7 +2,10 @@
 title: ALSA 音频系统：物理链路篇
 type: note
 status: seed
-tags: ["Linux", "驱动", "ALSA"]
+tags:
+  - Linux
+  - 驱动
+  - ALSA
 aliases: []
 sources: []
 updated_at: 2026-04-27

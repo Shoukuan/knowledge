@@ -1,0 +1,23 @@
+{
+  "attachmentFolderPath": "raw/assets",
+  "alwaysUpdateLinks": false,
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "newFileLocation": "root",
+  "showUnsupportedFiles": true,
+  "trashOption": "local",
+  "promptDelete": true,
+  "defaultViewMode": "preview",
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "foldHeading": true,
+  "foldIndent": true,
+  "userIgnoreFilters": [
+    "仿真工具/",
+    "专业书籍/",
+    "智能手表/",
+    "Trace32/",
+    ".trash/"
+  ]
+}

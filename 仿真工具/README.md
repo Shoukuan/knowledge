@@ -2,8 +2,14 @@
 title: 仿真工具
 type: index
 status: seed
-tags: ["simulation", "SIwave", "HFSS", "signal-integrity"]
-aliases: ["仿真软件", "SI/PI仿真"]
+tags:
+  - simulation
+  - SIwave
+  - HFSS
+  - signal-integrity
+aliases:
+  - 仿真软件
+  - SI/PI仿真
 sources: []
 updated_at: 2026-04-29
 ---

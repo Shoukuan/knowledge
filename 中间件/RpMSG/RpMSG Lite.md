@@ -2,12 +2,17 @@
 title: RPMSG Lite
 type: note
 status: seed
-tags: ["中间件", "RpMSG"]
+tags:
+  - 中间件
+  - RpMSG
 aliases: []
 sources: []
 updated_at: 2026-04-27
 ---
 # RPMSG Lite
+
+> **本文覆盖**：RPMsg-Lite 的初始化、no-copy 收发机制、共享内存配置项（`RL_ALLOW_CUSTOM_SHMEM_CONFIG` 等）。赶时间看「Usage」里初始化和 no-copy 两段，配置项等二次移植时再查。
+
 [RPMSG Lite](https://github.com/Shoukuan/rpmsg-lite)
 
 ![rpmsg_lite_arch](rpmsg_lite_arch.png)

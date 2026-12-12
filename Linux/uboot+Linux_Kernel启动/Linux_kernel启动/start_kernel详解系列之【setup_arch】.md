@@ -2,7 +2,10 @@
 title: start_kernel详解系列之【setup_arch】
 type: note
 status: seed
-tags: ["Linux", "uboot+Linux Kernel启动", "Linux kernel启动"]
+tags:
+  - Linux
+  - uboot+Linux Kernel启动
+  - Linux kernel启动
 aliases: []
 sources: []
 updated_at: 2026-04-27

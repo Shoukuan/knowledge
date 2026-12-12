@@ -2,7 +2,9 @@
 title: Coresight
 type: note
 status: seed
-tags: ["ARM", "coresight"]
+tags:
+  - ARM
+  - coresight
 aliases: []
 sources: []
 updated_at: 2026-04-27

@@ -2,7 +2,10 @@
 title: I2C驱动
 type: note
 status: seed
-tags: ["Linux", "驱动", "I2C"]
+tags:
+  - Linux
+  - 驱动
+  - I2C
 aliases: []
 sources: []
 updated_at: 2026-04-27

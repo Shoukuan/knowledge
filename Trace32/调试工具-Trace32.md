@@ -2,9 +2,15 @@
 title: 调试工具（三）：trace32
 type: note
 status: active
-tags: ["Trace32", "调试工具"]
-aliases: ["TRACE32", "Lauterbach Trace32", "Lauterbach"]
-sources: ["https://www.dumpstack.cn/index.php/2022/02/25/398.html#37"]
+tags:
+  - Trace32
+  - 调试工具
+aliases:
+  - TRACE32
+  - Lauterbach Trace32
+  - Lauterbach
+sources:
+  - https://www.dumpstack.cn/index.php/2022/02/25/398.html#37
 updated_at: 2026-04-28
 ---
 # 调试工具（三）：trace32

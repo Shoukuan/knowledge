@@ -2,7 +2,8 @@
 title: (RISCV) RISC-V System, Booting, And Interrupts
 type: note
 status: seed
-tags: ["RiscV"]
+tags:
+  - RiscV
 aliases: []
 sources: []
 updated_at: 2026-04-27

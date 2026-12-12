@@ -20,6 +20,13 @@ reports/
 .vscode/
 *.swp
 
+# Obsidian: keep vault config (app/core-plugins/templates), ignore per-machine state
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json
+.trash/
+
 # Ignore system files
 .DS_Store
 Thumbs.db

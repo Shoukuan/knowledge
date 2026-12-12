@@ -2,12 +2,22 @@
 title: PCIe
 type: note
 status: active
-tags: ["硬件接口", "PCIe", "总线"]
-aliases: ["PCI Express", "Peripheral Component Interconnect Express"]
-sources: ["https://r12f.com/posts/pcie-1-basics/", "硬件接口/PCIe/Linux PCIe源码解析.md"]
+tags:
+  - 硬件接口
+  - PCIe
+  - 总线
+aliases:
+  - PCI Express
+  - Peripheral Component Interconnect Express
+sources:
+  - https://r12f.com/posts/pcie-1-basics/
+  - 硬件接口/PCIe/Linux PCIe源码解析.md
 updated_at: 2026-04-28
 ---
 # PCIe
+
+> **本文覆盖**：r12f 的 PCIe 系列外链（基础概念、配置空间、事务层与数据链路层、物理层）、RC 与 EP 的角色和配置差异、协议三层速览。赶时间看「PCIe RC&EP」，协议细节追上面的外链。
+
 ## [PCIe（一） —— 基础概念与设备树](https://r12f.com/posts/pcie-1-basics/#PCIe%E6%80%BB%E4%BD%93%E6%A1%86%E5%9B%BE)
 
 ## [PCIe（二） —— 配置空间](https://r12f.com/posts/pcie-2-config/)

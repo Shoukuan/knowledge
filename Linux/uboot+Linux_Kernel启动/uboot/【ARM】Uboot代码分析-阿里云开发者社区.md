@@ -2,7 +2,10 @@
 title: 【ARM】Uboot代码分析-阿里云开发者社区
 type: note
 status: seed
-tags: ["Linux", "uboot+Linux Kernel启动", "uboot"]
+tags:
+  - Linux
+  - uboot+Linux Kernel启动
+  - uboot
 aliases: []
 sources: []
 updated_at: 2026-04-27

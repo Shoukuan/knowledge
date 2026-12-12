@@ -2,12 +2,18 @@
 title: Fastboot
 type: note
 status: seed
-tags: ["硬件接口", "USB", "fastboot"]
+tags:
+  - 硬件接口
+  - USB
+  - fastboot
 aliases: []
 sources: []
 updated_at: 2026-04-27
 ---
 # Fastboot
+
+> **本文覆盖**：Fastboot 基本概念、操作流程、常用命令一览、Host 与 Device 端源码结构。赶时间看「Fastboot 操作流程」，后面的命令清单当速查表用。
+
 Fastboot 是一种用于 Android 设备的协议，允许用户通过 USB 连接与设备进行通信，执行各种操作，如刷入系统镜像、解锁引导加载程序等。以下是 Fastboot 的基本概念和操作流程。  
 
 ## 基本概念

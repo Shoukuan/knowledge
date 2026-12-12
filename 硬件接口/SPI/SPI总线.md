@@ -2,9 +2,17 @@
 title: SPI 总线
 type: note
 status: active
-tags: ["SPI", "总线", "协议", "硬件接口"]
-aliases: ["SPI总线", "SPI协议", "SPI bus"]
-sources: ["https://blog.csdn.net/dzlyxzy/article/details/70140306"]
+tags:
+  - SPI
+  - 总线
+  - 协议
+  - 硬件接口
+aliases:
+  - SPI总线
+  - SPI协议
+  - SPI bus
+sources:
+  - https://blog.csdn.net/dzlyxzy/article/details/70140306
 updated_at: 2026-05-01
 ---
 # SPI 总线

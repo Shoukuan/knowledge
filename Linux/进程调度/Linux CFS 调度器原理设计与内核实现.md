@@ -2,9 +2,17 @@
 title: Linux CFS 调度器：原理、设计与内核实现
 type: note
 status: active
-tags: ["Linux", "进程调度", "CFS", "调度器", "vruntime"]
-aliases: ["CFS调度器", "Completely Fair Scheduler"]
-sources: ["http://arthurchiao.art/blog/linux-cfs-design-and-implementation-zh/"]
+tags:
+  - Linux
+  - 进程调度
+  - CFS
+  - 调度器
+  - vruntime
+aliases:
+  - CFS调度器
+  - Completely Fair Scheduler
+sources:
+  - http://arthurchiao.art/blog/linux-cfs-design-and-implementation-zh/
 updated_at: 2026-05-01
 ---
 # Linux CFS 调度器

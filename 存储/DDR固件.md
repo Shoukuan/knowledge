@@ -2,9 +2,18 @@
 title: DDR4 初始化与校准
 type: note
 status: active
-tags: ["DDR4", "存储", "初始化", "校准", "内存训练"]
-aliases: ["DDR4初始化", "DDR training", "DDR calibration"]
-sources: ["https://www.systemverilog.io/design/ddr4-initialization-and-calibration/"]
+tags:
+  - DDR4
+  - 存储
+  - 初始化
+  - 校准
+  - 内存训练
+aliases:
+  - DDR4初始化
+  - DDR training
+  - DDR calibration
+sources:
+  - https://www.systemverilog.io/design/ddr4-initialization-and-calibration/
 updated_at: 2026-05-01
 ---
 # DDR4 初始化与校准

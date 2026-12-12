@@ -2,12 +2,17 @@
 title: Linux内存管理初始化
 type: note
 status: seed
-tags: ["Linux", "内存管理"]
+tags:
+  - Linux
+  - 内存管理
 aliases: []
 sources: []
 updated_at: 2026-04-27
 ---
 # Linux内存管理初始化
+
+> **本文覆盖**：物理内存的组织（node / zone / page）、内核与用户空间划分、物理内存初始化、分页机制、`paging_init`、`mm_init`。按这个顺序读，就是内核启动时的实际执行顺序。
+
 [Linux内存初始化](https://blog.csdn.net/u013836909/category_11623173.html)
 
 [linux内存管理——内存初始化1---物理内存初始化](https://blog.csdn.net/u013836909/article/details/136051700)

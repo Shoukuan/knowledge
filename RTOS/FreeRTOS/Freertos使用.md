@@ -2,9 +2,16 @@
 title: Freertos使用
 type: note
 status: active
-tags: ["RTOS", "FreeRTOS"]
-aliases: ["FreeRTOS", "freertos", "RTOS"]
-sources: ["https://doc.embedfire.com/rtos/freertos/zh/latest/index.html", "https://freertos.org/zh-cn-cmn-s/a00106.html"]
+tags:
+  - RTOS
+  - FreeRTOS
+aliases:
+  - FreeRTOS
+  - freertos
+  - RTOS
+sources:
+  - https://doc.embedfire.com/rtos/freertos/zh/latest/index.html
+  - https://freertos.org/zh-cn-cmn-s/a00106.html
 updated_at: 2026-04-28
 ---
 # Freertos使用

@@ -2,7 +2,9 @@
 title: Kmalloc和Vmalloc的区别
 type: note
 status: seed
-tags: ["Linux", "内存管理"]
+tags:
+  - Linux
+  - 内存管理
 aliases: []
 sources: []
 updated_at: 2026-04-27

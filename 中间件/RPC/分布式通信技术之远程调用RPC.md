@@ -2,9 +2,17 @@
 title: RPC 远程过程调用
 type: note
 status: active
-tags: ["RPC", "中间件", "分布式", "IPC", "Dubbo"]
-aliases: ["远程过程调用", "Remote Procedure Call"]
-sources: ["https://cloud.tencent.com/developer/article/1663930"]
+tags:
+  - RPC
+  - 中间件
+  - 分布式
+  - IPC
+  - Dubbo
+aliases:
+  - 远程过程调用
+  - Remote Procedure Call
+sources:
+  - https://cloud.tencent.com/developer/article/1663930
 updated_at: 2026-05-01
 ---
 # RPC 远程过程调用

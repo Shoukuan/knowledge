@@ -2,12 +2,17 @@
 title: linux平台设备驱动架构详解 Linux Platform Device and Driver
 type: note
 status: seed
-tags: ["Linux", "驱动"]
+tags:
+  - Linux
+  - 驱动
 aliases: []
 sources: []
 updated_at: 2026-04-27
 ---
 # linux平台设备驱动架构详解 Linux Platform Device and Driver
+
+> **本文覆盖**：platform 驱动的编写流程、GPIO 驱动实例、设备树节点如何变成 `platform_device` 并 match 到驱动。赶时间看「platform总线下的驱动编写流程」，要搞清 probe 从哪来就直接跳到「设备树解析过程」。
+
 [linux平台设备驱动架构详解 Linux Platform Device and Driver](https://blog.csdn.net/STN_LCD/article/details/78743422)
 
 ### platform总线下的驱动编写流程

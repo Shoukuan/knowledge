@@ -2,8 +2,13 @@
 title: 智能手表
 type: index
 status: seed
-tags: ["smartwatch", "GR5525", "GR5526", "embedded"]
-aliases: ["智能穿戴"]
+tags:
+  - smartwatch
+  - GR5525
+  - GR5526
+  - embedded
+aliases:
+  - 智能穿戴
 sources: []
 updated_at: 2026-04-29
 ---

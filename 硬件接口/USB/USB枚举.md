@@ -2,7 +2,9 @@
 title: USB枚举
 type: note
 status: seed
-tags: ["硬件接口", "USB"]
+tags:
+  - 硬件接口
+  - USB
 aliases: []
 sources: []
 updated_at: 2026-04-27

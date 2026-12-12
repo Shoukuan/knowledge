@@ -2,9 +2,18 @@
 title: CAN 协议
 type: note
 status: active
-tags: ["CAN", "总线", "协议", "硬件接口", "汽车电子"]
-aliases: ["CAN总线", "CAN bus", "CAN协议"]
-sources: ["https://www.cnblogs.com/pejoicen/p/3986587.html"]
+tags:
+  - CAN
+  - 总线
+  - 协议
+  - 硬件接口
+  - 汽车电子
+aliases:
+  - CAN总线
+  - CAN bus
+  - CAN协议
+sources:
+  - https://www.cnblogs.com/pejoicen/p/3986587.html
 updated_at: 2026-05-01
 ---
 # CAN 协议
